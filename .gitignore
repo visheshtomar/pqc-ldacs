@@ -1,0 +1,7 @@
+# PQC identity keys -- never commit secret keys!
+*.key
+*.pem
+
+# Python cache
+__pycache__/
+*.pyc
